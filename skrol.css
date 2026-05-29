@@ -1,0 +1,16 @@
+.pagination{
+margin-top:20px;
+}
+
+.pagination a{
+padding:8px 15px;
+background:#3498db;
+color:white;
+text-decoration:none;
+border-radius:4px;
+margin-right:5px;
+}
+
+.pagination a:hover{
+background:#2980b9;
+}
